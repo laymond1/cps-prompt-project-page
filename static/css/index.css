@@ -206,9 +206,17 @@ body {
 }
 
 .publication-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
   border-radius: var(--border-radius-lg);
   box-shadow: var(--shadow-lg);
   transition: var(--transition);
+}
+
+.publication-banner.result-figure {
+  max-height: none;
+  overflow: visible;
 }
 
 .publication-banner img:hover {
@@ -748,6 +756,5 @@ a:focus {
     box-shadow: none !important;
   }
 }
-
 
 
